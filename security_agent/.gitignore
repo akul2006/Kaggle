@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Google ADK framework cache files
+.adk/
+
+# Sensitive Configuration Files (Where your API Keys live!)
+.env
+
+# Generated Output Images
+Gemini_Generated_Image_*.png
+*.jpg
+*.jpeg
+
+# Generated Local State Files & Incident Tickets
+INCIDENT_TICKET_*.md
